@@ -65,3 +65,5 @@ This structure ensured accurate aggregation and scalable multi-dimensional analy
 4. Implement severity-based delay tracking dashboards for proactive risk mitigation.
 
 ---
+
+If report is not viewable on github, please download the file.
